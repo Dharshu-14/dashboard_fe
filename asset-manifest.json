@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/dashboard_fe/static/css/main.cf890fdb.css",
+    "main.js": "/dashboard_fe/static/js/main.6b5ab501.js",
+    "index.html": "/dashboard_fe/index.html",
+    "main.cf890fdb.css.map": "/dashboard_fe/static/css/main.cf890fdb.css.map",
+    "main.6b5ab501.js.map": "/dashboard_fe/static/js/main.6b5ab501.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.cf890fdb.css",
+    "static/js/main.6b5ab501.js"
+  ]
+}
