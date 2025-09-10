@@ -1,0 +1,56 @@
+{
+  "categories": [
+    {
+      "id": "cspm",
+      "title": "CSPM Executive Dashboard",
+      "widgets": [
+        {
+          "id": "cspm-1",
+          "title": "Cloud Accounts Risk",
+          "chartType": "bar",
+          "chartData": {
+            "labels": ["AWS", "Azure", "GCP", "Oracle", "Digital Ocean"],
+            "datasets": [{
+              "label": "High Risk Accounts",
+              "data": [12, 19, 3, 5, 2],
+              "backgroundColor": "rgba(239, 68, 68, 0.6)",
+              "borderColor": "rgba(239, 68, 68, 1)",
+              "borderWidth": 1
+            }]
+          }
+        },
+        { "id": "cspm-2", "title": "Cloud Account Risk Assessment", "content": "Details about cloud account risk." }
+      ]
+    },
+    {
+      "id": "cwpp",
+      "title": "CWPP Dashboard",
+      "widgets": [
+        { "id": "cwpp-1", "title": "Top 5 Namespace Specific Alerts", "content": "No graph data available." },
+        { "id": "cwpp-2", "title": "Workload Alerts", "content": "No graph data available." }
+      ]
+    },
+    {
+      "id": "registry",
+      "title": "Registry Scan",
+      "widgets": [
+          {
+            "id": "registry-1",
+            "title": "Image Risk Assessment",
+            "chartType": "line",
+            "chartData": {
+                "labels": ["January", "February", "March", "April", "May", "June"],
+                "datasets": [{
+                    "label": "Vulnerabilities Found",
+                    "data": [65, 59, 80, 81, 56, 55],
+                    "fill": false,
+                    "borderColor": "rgb(75, 192, 192)",
+                    "tension": 0.1
+                }]
+            }
+          },
+          { "id": "registry-2", "title": "Image Security Issues", "content": "2 Total images." }
+      ]
+    }
+  ]
+}
